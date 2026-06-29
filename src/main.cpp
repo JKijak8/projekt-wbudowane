@@ -150,9 +150,6 @@ String htmlPage() {
   html += "<a class='btn on' href='/led/on'>LED ON</a>";
   html += "<a class='btn off' href='/led/off'>LED OFF</a>";
   html += "</div>";
-  html += "<p><b>API status:</b> /api/status</p>";
-  html += "<p><b>GET:</b> /api/led/on oraz /api/led/off</p>";
-  html += "<p><b>POST:</b> /api/led z parametrem state=on lub state=off</p>";
   html += "</div></body></html>";
   return html;
 }
