@@ -38,6 +38,7 @@ void updateSensorData();
 String htmlPage();
 void setLed(bool state);
 void sendJsonStatus();
+void sendSensorData();
 void handleRoot();
 void handleLedOn();
 void handleLedOff();
@@ -81,7 +82,7 @@ void setup() {
   server.on("/led/off", HTTP_GET, handleLedOff);
 
   server.on("/api/status", HTTP_GET, sendJsonStatus);
-  server.on("/api/sensor", HTTP_GET, sendJsonStatus);
+  server.on("/api/sensor", HTTP_GET, sendSensorData);
   server.on("/api/led/on", HTTP_GET, handleApiLedOn);
   server.on("/api/led/off", HTTP_GET, handleApiLedOff);
   server.on("/api/led", HTTP_POST, handleApiLedPost);
