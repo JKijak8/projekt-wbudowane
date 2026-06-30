@@ -273,5 +273,4 @@ void reconnect() {
 void publish() {
   client.publish(topicTemp, String(temperature, 1).c_str());
   client.publish(topicHum, String(humidity, 1).c_str());
-  client.publish(topicLedStatus, ledState ? "ON" : "OFF");
 }
